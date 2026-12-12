@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, hsl(219, 81%, 17%), #243b55);
+    font-family: Arial, sans-serif;
+    color: rgb(235, 220, 220);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    background: #5a3250;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px 25px;
+    border-radius: 20px;
+    text-align: center;
+
+    box-shadow: 0 10px 35px rgba(20, 16, 16, 0.4);
+}
+
+h1 {
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #f6f8fa;
+    margin-bottom: 25px;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-around;
+    background: #0c1320;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.score h3 {
+    color: #ffd166;
+    margin-bottom: 10px;
+}
+
+.score span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.choice {
+    background: #394c70;
+    border: 2px solid transparent;
+    color: white;
+    padding: 20px;
+    width: 110px;
+    border-radius: 15px;
+    font-size: 35px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice span {
+    display: block;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.choice:hover {
+    background: #657fbd;
+    border-color: #ffd166;
+    transform: translateY(-5px);
+}
+
+.result-box {
+    background: #131d30;
+    padding: 20px;
+    margin: 25px 0;
+    border-radius: 15px;
+}
+
+.result-box h3 {
+    margin: 10px;
+    font-size: 16px;
+}
+
+#result {
+    color: #ffd166;
+    margin-top: 20px;
+}
+
+.reset {
+    background: #e76f51;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.reset:hover {
+    background: #b34e35;
+}
+
+@media (max-width: 420px) {
+    .game-container {
+        padding: 25px 12px;
+    }
+
+    .choices {
+        gap: 7px;
+    }
+
+    .choice {
+        width: 31%;
+        padding: 15px 5px;
+        font-size: 29px;
+    }
+}
